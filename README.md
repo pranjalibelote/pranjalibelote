@@ -1,6 +1,6 @@
 # Hi, I'm Pranjali Belote
 
-Final-year B.Tech Computer Science and Engineering student at JSPM University, Pune (2027 batch, CGPA 8.38). Java is my strongest language, and I am looking for a **Java developer internship or an entry-level software role in Pune**.
+I am a final-year B.Tech Computer Science student at JSPM University, Pune (2027 batch). I write Java and SQL, and I am looking for a **Java developer internship or entry-level role from January 2027**.
 
 ## What I'm working on
 
